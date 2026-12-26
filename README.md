@@ -27,9 +27,10 @@ Here are some ideas to get you started:
 
 ### Status
 - Currently working on:
-  - Package some software for [AOSC OS](https://github.com/AOSC-Dev)
   - [MyGO language](https://github.com/mygo-lang): Transpiler to Golang
-  - [Commune](https://github.com/commune-project): ActivityPub-enabled forum server
+  - limonnur forum
+  - [LemmyMS](https://github.com/LemmyMS): [Lemmy](https://github.com/LemmyNet) fork with multiple site serving support
+  - Package some software for [AOSC OS](https://github.com/AOSC-Dev)
 - Formerly worked on:
   - [Discourse](https://github.com/discourse)
-  - limonnur forum
+  - [Commune](https://github.com/commune-project): ActivityPub-enabled forum server
